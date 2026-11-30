@@ -68,15 +68,13 @@ export const UniversalProtections: React.FC<KYRContentBoxProps> = ({
             to="https://hcr.ny.gov/eviction"
             className="has-label"
           >
-            <Trans>NY Homes and Community Renewal eviction information</Trans>
+            <Trans>NY Homes and Community Renewal’s eviction information</Trans>
           </JFCLLinkExternal>
           <JFCLLinkExternal
-            to="https://www.metcouncilonhousing.org/help-answers/nonpayment-of-rent-eviction-cases/"
+            to="https://www.metcouncilonhousing.org/help-answers/evictions-and-housing-court"
             className="has-label"
           >
-            <Trans>
-              Met Council on Housing Nonpayment of Rent Eviction information
-            </Trans>
+            <Trans>Met Council on Housing’s eviction information</Trans>
           </JFCLLinkExternal>
 
           <p className="bold">
@@ -136,7 +134,7 @@ export const UniversalProtections: React.FC<KYRContentBoxProps> = ({
             className="has-label"
           >
             <Trans>
-              Met Council on Housing’s Guide to forming a tenant association
+              Met Council on Housing’s guide to forming a tenant association
             </Trans>
           </JFCLLinkExternal>
 
@@ -144,16 +142,16 @@ export const UniversalProtections: React.FC<KYRContentBoxProps> = ({
             <Trans>Learn more about requesting repairs</Trans>
           </p>
           <JFCLLinkExternal
-            to="https://www.metcouncilonhousing.org/getting-repairs"
+            to="https://www.metcouncilonhousing.org/help-answers/getting-repairs"
             className="has-label"
           >
-            <Trans>Met Council on Housing guide to getting repairs</Trans>
+            <Trans>Met Council on Housing’s guide to getting repairs</Trans>
           </JFCLLinkExternal>
           <JFCLLinkExternal
             to="https://housingcourtanswers.org/answers/for-tenants/hp-actions-tenants/"
             className="has-label"
           >
-            <Trans>Housing Court Answers repairs resources</Trans>
+            <Trans>Housing Court Answers’ repairs resources</Trans>
           </JFCLLinkExternal>
 
           <p className="bold">
@@ -392,8 +390,8 @@ export const GoodCauseProtections: React.FC<
                   <span className="formula">
                     {_(
                       msg`(Your current monthly rent ${formatMoney(
-                        rent,
-                      )} + ${INCREASE_PCT_STR}%)`,
+                        rent
+                      )} + ${INCREASE_PCT_STR}%)`
                     )}
                   </span>
                 </>
@@ -435,7 +433,7 @@ export const GoodCauseProtections: React.FC<
           </div>
           <p>
             <strong>
-              <Trans>Note</Trans>
+              <Trans>Reasonable Rent Increases</Trans>
             </strong>
             <br />
             <Trans>
@@ -449,7 +447,17 @@ export const GoodCauseProtections: React.FC<
             className="has-label"
             to="https://legalaidnyc.org/get-help/housing-problems/what-you-need-to-know-about-new-yorks-good-cause-eviction-law/#rent-increases"
           >
-            <Trans>Learn more about Reasonable Rent Increase</Trans>
+            <Trans>
+              Legal Aid Society’s information on Reasonable Rent Increase
+            </Trans>
+          </JFCLLinkExternal>
+          <JFCLLinkExternal
+            className="has-label"
+            to="https://www.nyc.gov/content/tenantprotection/pages/good-cause-eviction-information-for-tenants#:~:text=I%27m%20facing%20an%20unreasonable%20rent%20increase.%20How%20can%20I%20use%20the%20Good%20Cause%20Eviction%20law%20to%20challenge%20this%3F"
+          >
+            <Trans>
+              Mayor’s Office’s information on Reasonable Rent Increase
+            </Trans>
           </JFCLLinkExternal>
         </ContentBoxItem>
         <ContentBoxItem
@@ -479,7 +487,7 @@ export const GoodCauseProtections: React.FC<
               <ul
                 id="good-cause-eviction-reasons-list"
                 aria-label={_(
-                  msg`Under the Good Cause Eviction law, landlords are allowed to evict tenants for the following “good cause” reasons:`,
+                  msg`Under the Good Cause Eviction law, landlords are allowed to evict tenants for the following “good cause” reasons:`
                 )}
               >
                 <li>
@@ -557,23 +565,23 @@ export const GoodCauseProtections: React.FC<
         >
           <JFCLLinkExternal to="https://housingjusticeforall.org/kyr-good-cause">
             <Trans>
-              Housing Justice for All{" "}
+              Housing Justice for All’s{" "}
               <span className="good-cause-text-group">Good Cause</span> Eviction
-              fact sheet
+              guide
             </Trans>
           </JFCLLinkExternal>
-          <JFCLLinkExternal to="https://www.metcouncilonhousing.org/paying-the-rent">
+          <JFCLLinkExternal to="https://www.metcouncilonhousing.org/help-answers/your-lease">
             <Trans>
-              Met Council on Housing{" "}
+              Met Council on Housing’s{" "}
               <span className="good-cause-text-group">Good Cause</span> Eviction
-              fact sheet
+              guide
             </Trans>
           </JFCLLinkExternal>
           <JFCLLinkExternal to="https://www.nyc.gov/content/tenantprotection/pages/good-cause-eviction-information-for-tenants">
             <Trans>
               NYC Tenant Protection Cabinet’s{" "}
               <span className="good-cause-text-group">Good Cause</span> Eviction
-              Guide
+              guide
             </Trans>
           </JFCLLinkExternal>
         </ContentBoxItem>
@@ -771,7 +779,7 @@ export const GoodCauseExercisingRights: React.FC<
             <Trans>Met Council on Housing</Trans>
           </JFCLLinkExternal>
           <JFCLLinkExternal to="https://www.metcouncilonhousing.org/copy-of-campaigns-for-fun">
-            <Trans>Call Met Council on Housing Hotline</Trans>
+            <Trans>Call Met Council on Housing’s Hotline</Trans>
           </JFCLLinkExternal>
         </ContentBoxItem>
         {children}
@@ -791,7 +799,7 @@ export const RentStabilizedProtections: React.FC<KYRContentBoxProps> = ({
   const { _ } = useLingui();
 
   const defaultTitle = _(
-    msg`Protections if you live in a rent stabilized apartment`,
+    msg`Protections if you live in a rent stabilized apartment`
   );
   const itemProps = {
     coverageResult: coverageResult,
@@ -858,15 +866,11 @@ export const RentStabilizedProtections: React.FC<KYRContentBoxProps> = ({
           gtmId="rs_learn"
           {...itemProps}
         >
-          <p>
-            <Trans>
-              If you are the immediate family member of a rent-stabilized tenant
-              and have been living with them immediately prior to their moving
-              or passing away, you might be entitled to take over the lease.
-            </Trans>
-          </p>
-          <JFCLLinkExternal to="https://www.metcouncilonhousing.org/help-answers/about-rent-stabilization/">
-            <Trans>Met Council on Housing’s Rent Stabilization overview</Trans>
+          <JFCLLinkExternal to="https://www.nyc.gov/site/mayorspeu/programs/rent-stabilization.page">
+            <Trans>Mayor’s Office’s Rent Stabilization guide</Trans>
+          </JFCLLinkExternal>
+          <JFCLLinkExternal to="https://rentguidelinesboard.cityofnewyork.us/resources/faqs/rent-stabilization/">
+            <Trans>Rent Guideline Board’s Rent Stabilization guide</Trans>
           </JFCLLinkExternal>
         </ContentBoxItem>
         {children}
@@ -886,7 +890,7 @@ export const NYCHAProtections: React.FC<KYRContentBoxProps> = ({
   const { _ } = useLingui();
 
   const defaultTitle = _(
-    msg`Protections if you live in NYCHA or PACT/RAD housing`,
+    msg`Protections if you live in NYCHA or PACT/RAD housing`
   );
   const itemProps = {
     coverageResult: coverageResult,
@@ -974,7 +978,7 @@ export const NYCHAProtections: React.FC<KYRContentBoxProps> = ({
         </ContentBoxItem>
         <ContentBoxItem
           title={_(
-            msg`Learn more about NYCHA and PACT/RAD’s tenant protections`,
+            msg`Learn more about NYCHA and PACT/RAD’s tenant protections`
           )}
           gtmId="nycha_learn"
           {...itemProps}
@@ -985,11 +989,8 @@ export const NYCHAProtections: React.FC<KYRContentBoxProps> = ({
           <JFCLLinkExternal to="https://nylag.org/tenants-rights/public-housing-justice-project/">
             <Trans>NYLAG’s Public Housing Justice Project</Trans>
           </JFCLLinkExternal>
-          <JFCLLinkExternal to="https://nylag.org/tenants-rights/public-housing-justice-project/">
-            <Trans>PACT Fact Sheet</Trans>
-          </JFCLLinkExternal>
-          <JFCLLinkExternal to="https://www.nyc.gov/assets/nycha/downloads/pdf/PACT-Rights-Responsibilities-English.pdf">
-            <Trans>PACT Rights and Responsibilities Fact Sheet</Trans>
+          <JFCLLinkExternal to="https://www.nyc.gov/site/nycha/about/pact.page">
+            <Trans>NYCHA’s PACT information</Trans>
           </JFCLLinkExternal>
         </ContentBoxItem>
         {children}
